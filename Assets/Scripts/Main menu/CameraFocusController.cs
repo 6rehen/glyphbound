@@ -17,28 +17,28 @@ public class CameraFocusController : MonoBehaviour
         LevelToFocusOnReturn = -1;
     }
 
-    [Header("Посилання")]
+    [Header("Referencje")]
     public Transform gridContainer;
     public LevelProgressManager progressManager;
 
-    [Header("Напис рівня (картинка зверху)")]
-    [Tooltip("UI Image на ScreenHUDCanvas, куди підставляється картинка рівня")]
+    [Header("Napis poziomu (obrazek na górze)")]
+    [Tooltip("Obiekt UI Image na ScreenHUDCanvas, w którym wyświetlany jest obrazek poziomu")]
     public Image levelTitleImage;
-    [Tooltip("Масив спрайтів написів: Елемент 0 = Level I, Елемент 1 = Level II і т.д.")]
+    [Tooltip("Tablica sprite'ów napisów: Element 0 = Level I, Element 1 = Level II itd.")]
     public Sprite[] levelTitleSprites;
 
-    [Header("Підказка стану (текст знизу)")]
+    [Header("Wskazówka stanu (tekst na dole)")]
     public TMP_Text levelStatusText;
 
-    [Header("Стрілки навігації")]
+    [Header("Strzałki nawigacji")]
     public Button prevLevelButton;
     public Button nextLevelButton;
 
-    [Header("Рівні")]
+    [Header("Poziomy")]
     public string level1SceneName = "Level1";
 
-    [Header("Налаштування наближення")]
-    [Tooltip("Позиція Z камери на загальному плані (має збігатися з Target Z у MenuIntroController)")]
+    [Header("Ustawienia przybliżenia")]
+    [Tooltip("Pozycja Z kamery w widoku ogólnym (musi być zgodna z Target Z w MenuIntroController)")]
     public float overviewZ = -2.5f;
     public float zoomZ = 1.7f;
     public float offsetX = 0f;
@@ -83,7 +83,6 @@ public class CameraFocusController : MonoBehaviour
 
         RefreshMaskStates();
 
-        // Якщо повернулися після проходження рівня — одразу фокусуємося на цій масці
         if (LevelToFocusOnReturn > 0 && maskButtons.Length > 0)
         {
             int targetLevel = Mathf.Clamp(LevelToFocusOnReturn, 1, maskButtons.Length);

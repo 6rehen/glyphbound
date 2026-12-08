@@ -5,17 +5,17 @@ public class LevelProgressManager : MonoBehaviour
 {
     public enum MaskVisualState
     {
-        Locked,    // Закритий — звичайний камінь без кольору
-        Current,   // Поточний — білі очі та руни
-        Completed  // Пройдений — голубі очі та руни
+        Locked,
+        Current,
+        Completed
     }
 
-    [Header("Спрайти 3-х станів маски")]
+    [Header("Sprite'y 3 stanów maski")]
     public Sprite lockedSprite;
     public Sprite currentWhiteSprite;
     public Sprite completedBlueSprite;
 
-    [Header("Налаштування прогресу")]
+    [Header("Ustawienia postępu")]
     public int startingCurrentLevel = 1;
 
     private const string CurrentLevelKey = "CurrentUnlockedLevel";
@@ -87,7 +87,6 @@ public class LevelProgressManager : MonoBehaviour
         }
     }
 
-    // Викликай у сцені рівня, коли гравець пройшов рівень
     public void CompleteLevel(int completedLevelNumber)
     {
         PlayerPrefs.SetInt(CompletedPrefix + completedLevelNumber, 1);
@@ -101,7 +100,7 @@ public class LevelProgressManager : MonoBehaviour
         CurrentLevel = PlayerPrefs.GetInt(CurrentLevelKey, 1);
     }
 
-    [ContextMenu("Скинути прогрес (зробити 1 рівень поточним)")]
+    [ContextMenu("Zresetuj postęp (ustaw poziom 1 jako aktualny)")]
     public void ResetProgress()
     {
         PlayerPrefs.DeleteKey(CurrentLevelKey);

@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class GridFall : MonoBehaviour
 {
-    [Header("Налаштування")]
+    [Header("Ustawienia")]
     [SerializeField] private float speed = 20f;
     [SerializeField] private LayerMask wallLayer;
 
@@ -21,7 +21,7 @@ public class GridFall : MonoBehaviour
 
         ContactFilter2D filter = new ContactFilter2D();
         filter.SetLayerMask(wallLayer);
-        filter.useTriggers = false; // Ігноруємо крапочки, пастки та вихід
+        filter.useTriggers = false;
 
         hitResults.Clear();
         int hitCount = Physics2D.BoxCast(
@@ -40,7 +40,7 @@ public class GridFall : MonoBehaviour
 
             if (hit.distance <= 0.01f)
             {
-                Debug.LogWarning($"Кубик зачепився краєм за стіну: {hit.collider.name}");
+                Debug.LogWarning($"Kostka zahaczyła krawędzią o ścianę: {hit.collider.name}");
                 return;
             }
 

@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class LevelExit : MonoBehaviour
 {
-    [Header("Візуал закритого і відкритого виходу")]
+    [Header("Wygląd zamkniętego i otwartego wyjścia")]
     public SpriteRenderer exitRenderer;
     public Color lockedColor = new Color(1f, 1f, 1f, 0.25f);
     public Color unlockedColor = new Color(0.3f, 0.9f, 1f, 1f);

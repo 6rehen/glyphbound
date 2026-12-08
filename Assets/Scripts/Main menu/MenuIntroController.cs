@@ -3,17 +3,17 @@ using System.Collections;
 
 public class MenuIntroController : MonoBehaviour
 {
-    [Header("Спрайти ліан у світі")]
+    [Header("Sprite'y lian w świecie")]
     [SerializeField] private Transform leftVine;
     [SerializeField] private Transform rightVine;
     [SerializeField] private float vineSlideDistance = 8f;
 
-    [Header("Камера (Політ по Z)")]
+    [Header("Kamera (Lot po osi Z)")]
     [SerializeField] private Transform mainCamera;
     [SerializeField] private float startZ = -10f;
     [SerializeField] private float targetZ = -2.5f;
 
-    [Header("Налаштування анімації")]
+    [Header("Ustawienia animacji")]
     [SerializeField] private float animationDuration = 1.3f;
 
     public CameraFocusController cameraFocus;
@@ -21,7 +21,6 @@ public class MenuIntroController : MonoBehaviour
 
     private void Start()
     {
-        // Якщо повернулися після рівня — пропускаємо ліани та початковий відліт камери
         if (CameraFocusController.LevelToFocusOnReturn > 0)
         {
             isTriggered = true;

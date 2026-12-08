@@ -6,11 +6,11 @@ public class LevelManager : MonoBehaviour
 {
     public static LevelManager Instance { get; private set; }
 
-    [Header("Налаштування рівня")]
+    [Header("Ustawienia poziomu")]
     public int levelNumber = 1;
     public string mainMenuSceneName = "MainMenu";
 
-    [Header("Посилання в сцені")]
+    [Header("Referencje na scenie")]
     public LevelExit levelExit;
     public TMP_Text dotsCounterText;
 

@@ -4,11 +4,11 @@ using System.Collections.Generic;
 
 public class ShooterTrapManager : MonoBehaviour
 {
-    [Header("Ресурси")]
+    [Header("Zasoby")]
     [SerializeField] private TileBase shooterTile; 
     [SerializeField] private GameObject projectilePrefab; 
 
-    [Header("Налаштування стрільби")]
+    [Header("Ustawienia strzelania")]
     [SerializeField] private float shootInterval = 2f; 
     [SerializeField] private float startDelay = 1f;    
 

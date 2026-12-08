@@ -58,7 +58,7 @@ public class TrapTilemap : MonoBehaviour
 
     private void Restart()
     {
-        Debug.Log("Гравець зачепив пастку на Tilemap!");
+        Debug.Log("Gracz dotknął pułapki na Tilemap!");
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 }
